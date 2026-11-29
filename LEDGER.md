@@ -11,3 +11,11 @@
 - Kurva budget: 100M node → 653.831; 300M → 706.888; 1B → 711.750 (sudah di floor). Dipilih 300M demi margin waktu.
 - Bug diperbaiki saat uji: typo facelet FL [21,40]→[21,41]; urutan array order di subsetGet untuk fromEnd.
 - Deadline: 2 Des 2026 19:00 WIB. Hadiah $175 untuk 50 tempat. Kuota: 0 terpakai untuk lomba ini; 1 slot dicadangkan untuk versi final — entri ini satu-satunya submit yang direncanakan.
+
+## Submission
+
+- Submission: 01a22762-a7c0-7367-86e5-4b1cd3d91ead
+- Commit: f3f387ff6d766019ce8542b988a248c5323ddbb9
+- Repo: https://github.com/lukmannurh/rubiks-cube-solver-01-run-20261129
+- Claim code: AF-NMH8J-N8D7T-M0C8G-DK4T9
+- Submitted: 2026-11-29T12:58:44.315Z (parent pipeline)
